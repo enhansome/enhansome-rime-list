@@ -923,7 +923,7 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![0][gh_770_stars]<br>![0][gh_770_forks]        | ![gh\_770\_commit][gh_770_commit] | [sgalal/rime-opencc-32bit-latest][gh_770]                                                 | Customize rime input schemata to use the latest OpenCC dictionaries (32-bit)                                                                                                                |
 | ![0][gh_769_stars]<br>![0][gh_769_forks]        | ![gh\_769\_commit][gh_769_commit] | [ha-pin/ime-guide][gh_769]                                                                | **Welcome to Slidev!**<br>Hapin Rime 方案使用指南<br> \<https//ha-pin.github.io/ime-guide>                                                                                                        |
 | ![0][gh_768_stars]<br>![0][gh_768_forks]        | ![gh\_768\_commit][gh_768_commit] | [amorphobia/jiandao-primer][gh_768]                                                       | **星空键道初探**<br>给初学者的键道教程<br> \<https//book.xuesong.io/jiandao-primer>                                                                                                                        |
-|                                                 | 🩹                                | ~~[zispace/ciku-ime](https://github.com/zispace/ciku-ime) ⭐ 19 \| 🐛 0 \| 📅 2026-11-02~~ | --                                                                                                                                                                                          |
+|                                                 | 🩹                                | ~~[zispace/ciku-ime](https://github.com/zispace/ciku-ime) ⭐ 20 \| 🐛 0 \| 📅 2026-11-02~~ | --                                                                                                                                                                                          |
 
 [gh_022]: https://github.com/rime/weasel
 
@@ -7097,4 +7097,4 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

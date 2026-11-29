@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "zispace",
                 "repo": "ciku-ime-sogou",
-                "stars": 19,
+                "stars": 20,
                 "topics": [
                   "chinese-words",
                   "ciku",
@@ -42,7 +42,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:23:53.364Z",
+    "last_updated": "2026-11-29T20:44:19.999Z",
     "original_repository_info": {
       "archived": false,
       "description": "RIME输入法相关软件、配置、词库和输入方案汇整。",
