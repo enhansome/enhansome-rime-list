@@ -42,7 +42,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:44:19.999Z",
+    "last_updated": "2026-12-01T02:46:37.053Z",
     "original_repository_info": {
       "archived": false,
       "description": "RIME输入法相关软件、配置、词库和输入方案汇整。",
@@ -50,7 +50,7 @@
       "id": 852100903,
       "language": "Python",
       "license": null,
-      "last_commit": "2026-11-28T05:53:07Z",
+      "last_commit": "2026-11-30T23:10:22Z",
       "open_issues": 0,
       "owner": "hantang",
       "repo": "rime-list",
@@ -62,7 +62,7 @@
         "rime"
       ]
     },
-    "original_repository_sha": "d51a3b5dc714dc925410f0229baaac745a9d362e",
+    "original_repository_sha": "577bac3996b8cca5560580578b83da38194d746e",
     "enhanced_repository": "enhansome/enhansome-rime-list",
     "enhanced_repository_description": null,
     "title": "Awesome RIME List with stars"
